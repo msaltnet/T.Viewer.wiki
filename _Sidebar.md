@@ -1,3 +1,4 @@
+- [주요기능 및 사용법](https://github.com/msaltnet/T.Viewer/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95)
+- [빌드하기](https://github.com/msaltnet/T.Viewer/wiki/%EB%B9%8C%EB%93%9C%ED%95%98%EA%B8%B0)
+- [Features and User Guide](https://github.com/msaltnet/T.Viewer/wiki/Features-and-User-Guide)
 - [Build and Run](https://github.com/msaltnet/T.Viewer/wiki/Build-and-Run)
-- [How to Use](https://github.com/msaltnet/T.Viewer/wiki/How-to-Use)
-- [Release Note](https://github.com/msaltnet/T.Viewer/wiki/Release-Note)
