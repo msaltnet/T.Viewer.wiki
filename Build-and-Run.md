@@ -15,14 +15,13 @@ cd T.Viewer
 npm install
 ```
 
-## Compiles and lauch electron application
+## Build
 To test the changes you launch a development version of T.Viewer on the workspace T.Viewer, which you are currently editing.
 ```
 cd T.Viewer
 npm run serve
 ```
 
-## Compiles and create executable production
 To create excutable production.
 ```
 cd T.Viewer
@@ -35,5 +34,13 @@ To verify source code, run test by bellow command simply.
 npm run test
 ```
 
-## Continuous Integration System
+## Unit Testing
+Run the tests directly from a terminal by running `npm run test:unit` from the T.Viewer folder.
+
+## Linting
+We use eslint for linting our sources. You can run eslint across the sources by calling `npm run lint` from a terminal or command prompt.
+
+To lint the source as you make changes you can install the eslint extension.
+
+## Continuous Integration
 [travis-ci T.Viewer](https://travis-ci.org/github/msaltnet/T.Viewer) is working with the repository.
