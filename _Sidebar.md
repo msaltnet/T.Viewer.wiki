@@ -1,3 +1,3 @@
 - [Build and Run](https://github.com/msaltnet/T.Viewer/wiki/Build-and-Run)
-- [How-to-Use](https://github.com/msaltnet/T.Viewer/wiki/How-to-Use)
+- [How to Use](https://github.com/msaltnet/T.Viewer/wiki/How-to-Use)
 - [Release Note](https://github.com/msaltnet/T.Viewer/wiki/Release-Note)
