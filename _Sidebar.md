@@ -2,3 +2,4 @@
 - [빌드하기](https://github.com/msaltnet/T.Viewer/wiki/%EB%B9%8C%EB%93%9C%ED%95%98%EA%B8%B0)
 - [Features and User Guide](https://github.com/msaltnet/T.Viewer/wiki/Features-and-User-Guide)
 - [Build and Run](https://github.com/msaltnet/T.Viewer/wiki/Build-and-Run)
+- [OSS Notice](https://github.com/msaltnet/T.Viewer/wiki/OSS-Notice)
