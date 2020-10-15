@@ -28,3 +28,12 @@
    - Font size
    - After clear dlog buffer
    - dlog timestamp print
+1. Shortcut
+   - Font size up, ctrl + +
+   - Font size down, ctrl + -
+   - Auto Scroll, ctrl + q
+   - Soft wrap ctrl + w
+   - Clear tab, ctrl + e
+   - Listen log, ctrl + space
+
+![shortcut](https://user-images.githubusercontent.com/9311990/96146228-0a001300-0f41-11eb-821e-4a7d27862e9d.png)
